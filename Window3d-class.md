@@ -23,5 +23,6 @@ The delLight() function is used to remove an already added light from the scene.
 delLight() has one parameter, the parameter is a Light class.
   - delLight(light)
 
-The addCamera() function will be used in the future to add a movable camera into the scene.
-This has not been implemented yet but it will take a Camera class as a parameter
+The addCamera() function is used to set the camera that the scene will use.
+addCamera() has one parameter, the parameter is a Camera class.
+  - addCamera(camera)
