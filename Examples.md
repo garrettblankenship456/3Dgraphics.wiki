@@ -1,7 +1,7 @@
 ## Examples for how to use the 3d library
 
 Simple spinning cube
-```
+```python
 # Import things needed
 from graphics3d import *
 
